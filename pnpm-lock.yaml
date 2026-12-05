@@ -206,7 +206,7 @@ importers:
     devDependencies:
       '@cybozu/eslint-config':
         specifier: ^26.2.0
-        version: 26.2.0(@types/eslint@8.4.3)(@typescript-eslint/utils@8.72.2(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)(supports-color@8.1.1)(typescript@6.0.3)
+        version: 26.2.0(@typescript-eslint/utils@8.72.2(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)(supports-color@8.1.1)(typescript@6.0.3)
       '@tsconfig/recommended':
         specifier: ^1.0.14
         version: 1.0.14
@@ -271,11 +271,11 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
       vite:
-        specifier: ^8.4.0
-        version: 8.4.0(@types/node@22.5.1)(terser@5.51.2)
+        specifier: ^8.4.1
+        version: 8.4.1(@types/node@22.5.1)(terser@5.51.2)
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@22.5.1)(vite@8.4.0(@types/node@22.5.1)(terser@5.51.2))
+        version: 5.1.2(@types/node@22.5.1)(vite@8.4.1(@types/node@22.5.1)(terser@5.51.2))
       web-ext:
         specifier: ^10.8.0
         version: 10.8.0(supports-color@8.1.1)
@@ -794,9 +794,6 @@ packages:
 
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
-
-  '@types/eslint@8.4.3':
-    resolution: {integrity: sha512-YP1S7YJRMPs+7KZKDb9G63n8YejIwW9BALq7a5j2+H4yl6iOv9CB29edho+cuFRrvmJbbaH2yiVChKLJVysDGw==}
 
   '@types/esrecurse@4.3.1':
     resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
@@ -3186,8 +3183,8 @@ packages:
     resolution: {integrity: sha512-zkd+e9S1AQHhmaBKye9zlFHWjOwVgqXl1q3ECYy8561K7qxR2cREf/STLskulBFd78k6AOFeA+ff1TtEzk9bAA==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postcss@8.5.33:
-    resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
   powershell-utils@0.2.1:
@@ -3475,6 +3472,10 @@ packages:
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
+
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
 
   source-map-support@0.4.18:
     resolution: {integrity: sha512-try0/JqxPLF9nOjvSta7tVondkP5dwgyLDjVoyMDlmjugT2lRZ1OfsrYTkCd2hkDnJTKRbO/Rl3orm8vlsUzbA==}
@@ -3790,8 +3791,8 @@ packages:
   validate-npm-package-license@3.0.4:
     resolution: {integrity: sha512-DpKm2Ui/xN7/HQKCtpZxoRWBhZ9Z0kqtygG8XCgNQ8ZlDnxuQmWhj566j8fN4Cu3/JmbhsDo7fcAJq4s9h27Ew==}
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -4203,7 +4204,7 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.9
 
-  '@cybozu/eslint-config@26.2.0(@types/eslint@8.4.3)(@typescript-eslint/utils@8.72.2(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)(supports-color@8.1.1)(typescript@6.0.3)':
+  '@cybozu/eslint-config@26.2.0(@typescript-eslint/utils@8.72.2(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@eslint/css': 2.0.1
       '@eslint/js': 10.0.1(eslint@10.16.0(supports-color@8.1.1))
@@ -4215,7 +4216,7 @@ snapshots:
       eslint-plugin-import-x: 4.17.1(@typescript-eslint/utils@8.72.2(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-jsx-a11y-x: 0.2.0(eslint@10.16.0(supports-color@8.1.1))
       eslint-plugin-n: 18.5.0(eslint@10.16.0(supports-color@8.1.1))(typescript@6.0.3)
-      eslint-plugin-prettier: 5.5.7(@types/eslint@8.4.3)(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)
+      eslint-plugin-prettier: 5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1)
       eslint-plugin-react-hooks: 7.1.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)
       globals: 17.13.0
       typescript: 6.0.3
@@ -4610,12 +4611,6 @@ snapshots:
 
   '@types/deep-eql@4.0.2': {}
 
-  '@types/eslint@8.4.3':
-    dependencies:
-      '@types/estree': 1.0.9
-      '@types/json-schema': 7.0.15
-    optional: true
-
   '@types/esrecurse@4.3.1': {}
 
   '@types/estree@1.0.9': {}
@@ -4827,14 +4822,14 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.12.2':
     optional: true
 
-  '@vitest/mocker@5.1.2(vite@8.4.0(@types/node@22.5.1)(terser@5.51.2))':
+  '@vitest/mocker@5.1.2(vite@8.4.1(@types/node@22.5.1)(terser@5.51.2))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.0(@types/node@22.5.1)(terser@5.51.2)
+      vite: 8.4.1(@types/node@22.5.1)(terser@5.51.2)
 
   '@vitest/spy@5.1.2': {}
 
@@ -6030,14 +6025,13 @@ snapshots:
     dependencies:
       eslint: 9.39.4(supports-color@8.1.1)
 
-  eslint-plugin-prettier@5.5.7(@types/eslint@8.4.3)(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@8.1.1)))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.10.1):
     dependencies:
       eslint: 10.16.0(supports-color@8.1.1)
       prettier: 3.10.1
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
-      '@types/eslint': 8.4.3
       eslint-config-prettier: 10.1.8(eslint@10.16.0(supports-color@8.1.1))
 
   eslint-plugin-react-hooks@7.1.1(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1):
@@ -7198,11 +7192,11 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  postcss@8.5.33:
+  postcss@8.5.34:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   powershell-utils@0.2.1: {}
 
@@ -7523,6 +7517,8 @@ snapshots:
 
   source-map-js@1.2.2: {}
 
+  source-map-js@1.3.0: {}
+
   source-map-support@0.4.18:
     dependencies:
       source-map: 0.5.7
@@ -7829,11 +7825,11 @@ snapshots:
       spdx-correct: 3.1.1
       spdx-expression-parse: 3.0.1
 
-  vite@8.4.0(@types/node@22.5.1)(terser@5.51.2):
+  vite@8.4.1(@types/node@22.5.1)(terser@5.51.2):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.33
+      postcss: 8.5.34
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
@@ -7842,10 +7838,10 @@ snapshots:
       napi-windows-process-start-time: 0.1.0
       terser: 5.51.2
 
-  vitest@5.1.2(@types/node@22.5.1)(vite@8.4.0(@types/node@22.5.1)(terser@5.51.2)):
+  vitest@5.1.2(@types/node@22.5.1)(vite@8.4.1(@types/node@22.5.1)(terser@5.51.2)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.0(@types/node@22.5.1)(terser@5.51.2))
+      '@vitest/mocker': 5.1.2(vite@8.4.1(@types/node@22.5.1)(terser@5.51.2))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -7856,7 +7852,7 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.0(@types/node@22.5.1)(terser@5.51.2)
+      vite: 8.4.1(@types/node@22.5.1)(terser@5.51.2)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 22.5.1
