@@ -256,8 +256,8 @@ importers:
         specifier: ^3.10.2
         version: 3.10.2
       release-please:
-        specifier: ^17.11.2
-        version: 17.11.2(supports-color@8.1.1)
+        specifier: ^17.12.0
+        version: 17.12.0(supports-color@8.1.1)
       rimraf:
         specifier: ^6.1.4
         version: 6.1.4
@@ -3322,8 +3322,8 @@ packages:
     resolution: {integrity: sha512-G08Dxvm4iDN3MLM0EsP62EDV9IuhXPR6blNz6Utcp7zyV3tr4HVNINt6MpaRWbxoOHT3Q7YN2P+jaHX8vUbgog==}
     engines: {node: '>= 0.10'}
 
-  release-please@17.11.2:
-    resolution: {integrity: sha512-we0+NgyHjvczxrilD6aujnRNuASd65Jem0dY5evevxSZvz8BnKnB/QRN3UzGA229fcV09lKCYbqeE9HgkXzGmA==}
+  release-please@17.12.0:
+    resolution: {integrity: sha512-bvBgcueTiWuReTp/NInVJtL+g0Yi89Mwfm9rZFBjJp1ZcDbS7EFt8fY2NEViVKFhNxEEtMs+fuVY96dEnKrumw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -5702,7 +5702,7 @@ snapshots:
       handlebars: 4.7.10
       json-stringify-safe: 5.0.1
       meow: 8.1.2
-      semver: 7.8.5
+      semver: 7.8.6
       split: 1.0.1
 
   conventional-commits-filter@3.0.0:
@@ -6984,7 +6984,7 @@ snapshots:
     dependencies:
       hosted-git-info: 4.1.0
       is-core-module: 2.9.0
-      semver: 7.8.5
+      semver: 7.8.6
       validate-npm-package-license: 3.0.4
 
   normalize-path@3.0.0: {}
@@ -7322,7 +7322,7 @@ snapshots:
 
   relateurl@0.2.7: {}
 
-  release-please@17.11.2(supports-color@8.1.1):
+  release-please@17.12.0(supports-color@8.1.1):
     dependencies:
       '@conventional-commits/parser': 0.4.1
       '@google-automations/git-file-utils': 3.2.0
@@ -7347,7 +7347,7 @@ snapshots:
       jsonpath-plus: 10.3.0
       node-html-parser: 6.0.0
       parse-github-repo-url: 1.4.1
-      semver: 7.8.5
+      semver: 7.8.6
       type-fest: 3.1.0
       typescript: 4.7.4
       unist-util-visit: 2.0.3
