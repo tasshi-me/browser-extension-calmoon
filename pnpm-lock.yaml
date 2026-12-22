@@ -256,7 +256,7 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       release-please:
-        specifier: ^17.13.0
+        specifier: ^17.13.1
         version: 17.13.1(supports-color@8.1.1)
       rimraf:
         specifier: ^6.1.5
