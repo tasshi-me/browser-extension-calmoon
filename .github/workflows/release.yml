@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
-      - uses: nodenv/actions/node-version@41bf9a7afd1f6bcfad7d70b89b9cdbc0e34e0ec8 # main
+      - uses: nodenv/actions/node-version@9a5afc87f551459607d95aaeabe21a4e7fdc96d9 # main
         id: nodenv
       - name: Use Node.js ${{ steps.nodenv.outputs.node-version }}
         uses: actions/setup-node@v7
